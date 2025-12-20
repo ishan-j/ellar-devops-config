@@ -1,7 +1,7 @@
 pipeline {
     agent any
     environment {
-        DOCKER_REGISTRY = "your-dockerhub-username"
+        DOCKER_REGISTRY = "IshanJ10"
     }
     stages {
         stage('Cleanup') {
@@ -9,9 +9,9 @@ pipeline {
         }
         stage('Checkout Source & DevOps') {
             steps {
-                dir('src-frontend') { git 'https://github.com/user/frontend-repo.git' }
-                dir('src-backend') { git 'https://github.com/user/backend-repo.git' }
-                dir('devops') { git 'https://github.com/user/devops-config.git' }
+                dir('src-frontend') { git 'https://github.com/ishan-j/ellar-frontend.git' }
+                dir('src-backend') { git 'https://github.com/ishan-j/ellar-backend.git' }
+                dir('devops') { git 'https://github.com/ishan-j/ellar-devops-config.git' }
             }
         }
         stage('Build & Push Images') {
