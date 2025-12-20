@@ -2,9 +2,9 @@
 FROM node:18-alpine AS build
 WORKDIR /app
 # Context will be the 'frontend' folder in the source-code repo
-COPY package*.json ./
+COPY frontend-src/package*.json ./
 RUN npm install
-COPY . .
+COPY frontend-src/ .
 RUN npm run build
 
 # Stage 2: Serve the app with Nginx
