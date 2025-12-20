@@ -20,6 +20,8 @@ spec:
         env:
         - name: DB_HOST
           value: "mysql-service" # This matches the Service name above
+      imagePullSecrets:
+      - name: regcred
 ---
 apiVersion: v1
 kind: Service
