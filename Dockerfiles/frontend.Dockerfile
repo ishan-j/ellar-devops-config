@@ -2,8 +2,11 @@
 FROM node:18-alpine AS build
 WORKDIR /app
 # Context will be the 'frontend' folder in the source-code repo
-COPY frontend-src/package*.json ./
-RUN npm install
+COPY frontend-src/package.json ./
+COPY frontend-src/package-lock.json* ./
+
+# This command will print the files in Jenkins console so we can debug if it fails again
+RUN ls -la && npm install
 COPY frontend-src/ .
 RUN npm run build
 
