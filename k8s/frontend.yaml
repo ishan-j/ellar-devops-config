@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: your-docker-user/my-frontend:latest
+        image: IshanJ10/frontend:latest
         ports:
         - containerPort: 80
 ---

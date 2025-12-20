@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: backend
-        image: your-docker-user/my-backend:latest
+        image: IshanJ10/backend:latest
         ports:
         - containerPort: 5000
         env:
