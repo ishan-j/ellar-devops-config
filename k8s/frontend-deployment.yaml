@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: IshanJ10/frontend:latest
+        image: docker.io/ishanj10/frontend:latest
         ports:
         - containerPort: 80
       imagePullSecrets:
